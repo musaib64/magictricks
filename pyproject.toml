@@ -1,0 +1,12 @@
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "math-magic-tricks"
+version = "0.1.0"
+description = "A Python package for mathematical tricks and puzzles"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
